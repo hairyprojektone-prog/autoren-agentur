@@ -13,3 +13,13 @@ Gepflegt vom Konkurrenz-Radar. Pro Titel: Autor, Titel, Link, Sterne (Anzahl), B
 | Norman Falkner | Krisenvorsorge für Einsteiger (72-Stunden-Plan) | https://www.amazon.de/-/en/KRISENVORSORGE-EINSTEIGER-Prepper-Handbuch-Selbstversorgung-72-Stunden-Plan/dp/B0GXVJ2HYQ | 4,4 (20) | – | – | 18.11.2026 |
 | Carsten Bothe | Der beste Rat ist Vorrat | https://www.amazon.de/-/en/beste-Rat-ist-Vorrat-Stromausfall/dp/3966645505 | 3,9 (11) | – | – | 18.11.2026 |
 | Björn Eickhoff | Ratgeber Krisenvorsorge (Wieland, 10/2025) | https://www.lesejury.de/bjoern-eickhoff/buecher/ratgeber-krisenvorsorge/9783948264314 | nicht verfügbar | – | 19,90 € | 18.11.2026 |
+
+## Ränge 30.11.2026 (amazon.de)
+
+| Titel | Rang Bücher | Sterne (Anzahl) |
+|---|---|---|
+| Falkner: Krisenvorsorge für Einsteiger | 10.152 (Nr. 1 Nahrungssuche) | 4,4 (25) |
+| Schmitt: Wenn die Krise kommt | 55.714 | 4,7 |
+| Jungnischke: Blackout Vorsorge | 192.142 | 4,1 |
+| Hein: Blackout Krisenvorsorge | 634.216 | 4,7 |
+| Malabago: Blackout- und Krisenvorsorge | 1.397.833 | 4,1 |

@@ -12,6 +12,21 @@ Format:
 
 ---
 
+## 2026-11-30 · Performance-Analyst
+- Erkenntnis: Buch-Einstieg zum dritten Mal klar schwächer: „Wie versprochen: Heute zeige ich euch alles“ 9 Aufrufe vs. Problem-Reels derselben Woche 85–116.
+- Beleg: Metricool, Reels 22.–27.11.
+- Folge: Regel „Problem zuerst, Buch zuletzt“ ist bestätigt und gilt fest.
+
+## 2026-11-30 · Performance-Analyst
+- Erkenntnis: Reichweite stagniert bei ~100 pro Reel; Wegwischen 84–93 %, 0 Interaktionen. Uhrzeit (19 Uhr vs. 23 Uhr) macht keinen sichtbaren Unterschied.
+- Beleg: Metricool, Reels 20.–27.11.
+- Folge: Engpass ist das erste Videobild. Checkliste „Die ersten 2 Sekunden“ (inhalte/geplant/2026-KW50-leif-hartmann.md).
+
+## 2026-11-30 · Konkurrenz-Radar
+- Erkenntnis: Erster Bestsellerrang: Nr. 414 in „Ehe Allgemein“.
+- Beleg: amazon.de, 30.11.2026
+- Folge: Wöchentlich verfolgen.
+
 ## 2026-11-23 · Performance-Analyst
 - Erkenntnis: Reels über das Problem des Lesers (direkte Ansprache von Männern) erreichten je ~100 Personen, Reels über Buch/Autor („Es ist da“, „Ich bin Autor“) nur 5–6.
 - Beleg: Metricool, Reels vom 20.11. (111/103 vs. 6/5 Aufrufe)
