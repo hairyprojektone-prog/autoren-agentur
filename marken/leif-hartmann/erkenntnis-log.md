@@ -12,6 +12,11 @@ Format:
 
 ---
 
+## 2026-12-04 · Markenwächter
+- Erkenntnis: Zwei Captions in Folge (04.12., 06.12.) fordern „Schreib die Nummer in die Kommentare“, ohne dass im Text nummerierte Aussagen stehen.
+- Beleg: Metricool-Planer, Reels 04.12. und 06.12.
+- Folge: Nummern-Aufforderung nur nutzen, wenn das Video die Aussagen sichtbar nummeriert (1, 2, 3). Sonst „Schreib ihn/es in die Kommentare“. Unklare Aufforderungen senken die Kommentarbereitschaft.
+
 ## 2026-11-30 · Performance-Analyst
 - Erkenntnis: Buch-Einstieg zum dritten Mal klar schwächer: „Wie versprochen: Heute zeige ich euch alles“ 9 Aufrufe vs. Problem-Reels derselben Woche 85–116.
 - Beleg: Metricool, Reels 22.–27.11.
