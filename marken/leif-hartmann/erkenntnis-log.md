@@ -12,6 +12,21 @@ Format:
 
 ---
 
+## 2026-12-07 · Performance-Analyst
+- Erkenntnis: Reichweite sinkt (letzte 4 Reels Ø 44 Aufrufe, zwei unter 20); nach 17 Reels 0 Kommentare/Speicherungen, 4 Follower.
+- Beleg: Metricool, Reels 29.11.–04.12.
+- Folge: Organische Reichweite allein trägt nicht. Startpublikum aufbauen (Vorschlag 07.12.), Frequenz auf 3/Woche senken, Qualität hoch.
+
+## 2026-12-07 · Performance-Analyst
+- Erkenntnis: „Kennt ihr diesen Kreis?“ hat die niedrigste Wegwisch-Quote (69 %) und die meisten Aufrufe der Woche (112).
+- Beleg: Metricool, Reel 30.11.
+- Folge: Rubrik „Kennt ihr das?“ (erkennbare Paar-Dynamik als Frage) fest einplanen; Kandidat für bezahlten Test.
+
+## 2026-12-07 · Konkurrenz-Radar
+- Erkenntnis: Taschenbuch-Rang fällt (Nr. 414 → Nr. 1.205 in „Ehe Allgemein“). E-Book Nr. 132 in „Ehe Allgemein (Kindle)“.
+- Beleg: amazon.de, 30.11. und 07.12.
+- Folge: Sichtbarkeit auf Amazon braucht Rezensionen und die neue Beschreibung.
+
 ## 2026-12-04 · Markenwächter
 - Erkenntnis: Zwei Captions in Folge (04.12., 06.12.) fordern „Schreib die Nummer in die Kommentare“, ohne dass im Text nummerierte Aussagen stehen.
 - Beleg: Metricool-Planer, Reels 04.12. und 06.12.
