@@ -12,6 +12,16 @@ Format:
 
 ---
 
+## 2026-12-14 · Performance-Analyst
+- Erkenntnis: „Über Jahr 20 gibt es fast keinen Ratgeber“ = bestes Reel bisher: erste Speicherung, 55 % Wegwischen, 7,3 Sek. Zuschauzeit, 134 Aufrufe.
+- Beleg: Metricool, Reel 06.12.
+- Folge: Thema „die lange Ehe, für die es keine Ratgeber gibt“ (Leifs Marktlücke) als Kernbotschaft ausbauen; Gewinner-Muster = wiedererkennbare Lebensphase/Dynamik ohne Urteil.
+
+## 2026-12-14 · Performance-Analyst
+- Erkenntnis: Die übrigen Reels der Woche erreichten nur 9–15 Menschen.
+- Beleg: Metricool, Reels 07.–11.12.
+- Folge: Tägliches Posten ohne Reaktionen drückt die Reichweite weiter. Frequenz senken, Startpublikum aufbauen (Vorschlag 07.12.).
+
 ## 2026-12-07 · Performance-Analyst
 - Erkenntnis: Reichweite sinkt (letzte 4 Reels Ø 44 Aufrufe, zwei unter 20); nach 17 Reels 0 Kommentare/Speicherungen, 4 Follower.
 - Beleg: Metricool, Reels 29.11.–04.12.
