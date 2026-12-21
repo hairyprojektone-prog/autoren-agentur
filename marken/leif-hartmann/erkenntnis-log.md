@@ -12,6 +12,11 @@ Format:
 
 ---
 
+## 2026-12-21 · Performance-Analyst
+- Erkenntnis: Die Reichweite hat sich erholt. Die 4 Reels vom 13.–18.12. hatten 107–121 Aufrufe (Vorwoche oft 9–15). Aber: 0 Likes, 0 Kommentare, 0 Speicherungen. Viele wischen weg (62–76 %), Zuschauzeit 3,1–5,6 Sek.
+- Beleg: Metricool, Reels 13.12. (121), 14.12. (113), 16.12. (118), 18.12. (107). Follower unverändert 4.
+- Folge: Rhythmus jeden 2. Tag beibehalten. Hebel ist jetzt der Einstieg (erste 2 Sekunden, Checkliste KW 50) und eine klare, leichte Frage, die man ohne Nachdenken beantworten kann. Das beste Reel (16.12., „Vier Wörter“) zeigte die Botschaft direkt als Text.
+
 ## 2026-12-14 · Performance-Analyst
 - Erkenntnis: „Über Jahr 20 gibt es fast keinen Ratgeber“ = bestes Reel bisher: erste Speicherung, 55 % Wegwischen, 7,3 Sek. Zuschauzeit, 134 Aufrufe.
 - Beleg: Metricool, Reel 06.12.

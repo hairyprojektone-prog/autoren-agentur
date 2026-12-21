@@ -23,3 +23,6 @@ Gepflegt vom Konkurrenz-Radar. Pro Titel: Autor, Titel, Link, Sterne (Anzahl), B
 | Jungnischke: Blackout Vorsorge | 192.142 | 4,1 |
 | Hein: Blackout Krisenvorsorge | 634.216 | 4,7 |
 | Malabago: Blackout- und Krisenvorsorge | 1.397.833 | 4,1 |
+
+## 2026-12-21 · Konkurrenz-Radar
+- Falkner (B0GXVJ2HYQ): Nr. 5.980 in Bücher (14.12.: ca. 9.178), 26 Rezensionen (+1). Quelle: amazon.de/dp/B0GXVJ2HYQ, Abruf 21.12.2026. Steigt vor dem Jahreswechsel, passt zum Vorsorge-Anlass Neujahr.
