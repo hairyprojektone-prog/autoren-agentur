@@ -11,3 +11,6 @@ Gepflegt vom Konkurrenz-Radar. Pro Titel: Autor, Titel, Link, Sterne (Anzahl), B
 
 ## 2026-12-21 · Konkurrenz-Radar (eigener Titel)
 - Leif Taschenbuch Nr. 2.168 „Ehe Allgemein“ (14.12.: 1.709), E-Book Nr. 246 „Ehe Allgemein“, Nr. 87 „Beratungspsychologie“. Quelle: amazon.de, Abruf 21.12.2026.
+
+## 2026-12-28 · Konkurrenz-Radar (eigener Titel)
+- Ränge Leif: nicht verfügbar. Amazon hat die automatische Abfrage blockiert (Abruf 28.12.2026).

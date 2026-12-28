@@ -26,3 +26,6 @@ Gepflegt vom Konkurrenz-Radar. Pro Titel: Autor, Titel, Link, Sterne (Anzahl), B
 
 ## 2026-12-21 · Konkurrenz-Radar
 - Falkner (B0GXVJ2HYQ): Nr. 5.980 in Bücher (14.12.: ca. 9.178), 26 Rezensionen (+1). Quelle: amazon.de/dp/B0GXVJ2HYQ, Abruf 21.12.2026. Steigt vor dem Jahreswechsel, passt zum Vorsorge-Anlass Neujahr.
+
+## 2026-12-28 · Konkurrenz-Radar
+- Bestsellerrang Falkner: nicht verfügbar. Amazon hat die automatische Abfrage blockiert (Abruf 28.12.2026). Nächster Versuch beim Wochenzyklus 04.01.

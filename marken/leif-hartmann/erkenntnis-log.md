@@ -12,6 +12,11 @@ Format:
 
 ---
 
+## 2026-12-28 · Performance-Analyst
+- Erkenntnis: Die Reichweite bleibt bei rund 110 Aufrufen, wenn zwischen zwei Reels ein Tag Pause liegt. Das Reel direkt am Folgetag (21.12., einen Tag nach dem 20.12.) kam nur auf 73. Seit 8 Reels gibt es weiterhin 0 Likes, 0 Kommentare und 0 Speicherungen.
+- Beleg: Metricool, Reels 20.12. (32), 21.12. (73), 23.12. (112), 25.12. (113). Follower unverändert 4.
+- Folge: Reichweite ist kein Engpass mehr. Engpass sind Reaktionen. Nächster Schritt: echtes Startpublikum (Leserteam/Umfeld) und eigene Kommentare bei passenden Konten. Ohne erste Reaktionen lernt Instagram nicht, wem es die Reels zeigen soll.
+
 ## 2026-12-21 · Performance-Analyst
 - Erkenntnis: Die Reichweite hat sich erholt. Die 4 Reels vom 13.–18.12. hatten 107–121 Aufrufe (Vorwoche oft 9–15). Aber: 0 Likes, 0 Kommentare, 0 Speicherungen. Viele wischen weg (62–76 %), Zuschauzeit 3,1–5,6 Sek.
 - Beleg: Metricool, Reels 13.12. (121), 14.12. (113), 16.12. (118), 18.12. (107). Follower unverändert 4.
